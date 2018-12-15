@@ -5,7 +5,7 @@ Welcome to the SecuritySLAs wiki!
 3. VMs(Virtual Machine(s))
 4. TPA(Third Party Authority)
 
-Follow the followin sequence:
+Follow the following sequence:
 1. Creating and Configuring the Cloud TestBed
 2. Setting up TPA and VMs
 3. Setting up SLA Services in TPA
