@@ -9,5 +9,5 @@ Cloud TestBed setup will use only one interface.
 - **PUBLIC_INTERFACE** interface to be used for the neutron networking.
 
 To ping from the CSP to VM, network space to be used as neutron implement the networking with namespaces.
-First ping from CSP to the VM with private subnet IP address.
-Second ping from SCP to the VM with public subnet IP address.
+- First ping from CSP to the VM with private subnet IP address.
+- Second ping from CSP to the VM with public subnet IP address.
