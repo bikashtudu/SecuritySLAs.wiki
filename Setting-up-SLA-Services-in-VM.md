@@ -1,11 +1,11 @@
 #### Setting up the loggers in the VMs
 move the files to **/etc/sla_logger** folder.
-1. useraccess/useraccess_logger.py
-2. userlogin/usercheck_logger.py
-3. service/service_logger.py
-4. software/integrity_logger.py
-5. software/integritystack_logger.py
-6. sla_logger.sh
+1. scripts/useraccess_logger.py
+2. scripts/usercheck_logger.py
+3. scripts/service_logger.py
+4. scripts/integrity_logger.py
+5. scripts/integritystack_logger.py
+6. scripts/sla_logger.sh
 
 #### Automating the logger in the VM
 move the following files into folder  **/etc/systemd/system** folder
