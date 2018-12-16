@@ -1,1 +1,0 @@
-[Next](https://github.com/bikashtudu/SecuritySLAs/wiki/Setting-up-TPA-and-VMs)
